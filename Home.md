@@ -1,1 +1,1 @@
-![Application UI](https://prntscr.com/j6wmxo)
+![Application UI](https://i.imgur.com/4vCd1h5.png)
