@@ -4,7 +4,7 @@
 
 With this application it's possible to simulate a markov chain provided via text file.
 
-The model that has to be followed can be found in the examples folder. Or [cick here](../master/Examples/morkov.txt).
+The model that has to be followed can be found in the examples folder. Or [cick here](../blob/master/Examples/morkov.txt).
 
 Through the `File` menu it's possible to access the `open` option, to read a markov matrix. The `save` option allows the user to save the results of the simulation along with the CTMC and DTMC matrixes which can later be read by the application if more simulations are needed.
 
