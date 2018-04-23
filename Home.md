@@ -1,4 +1,4 @@
-# Morkov Chain Simulator
+# Markov Chain Simulator
 ###### By Alessandra Helena and Henrique Jung
 ![Application UI](https://i.imgur.com/4vCd1h5.png)
 
